@@ -331,10 +331,11 @@ header {
     justify-content: center;
     align-items: center;
     min-height: calc(100vh - 200px);
-    padding: 40px 20px;
+    padding: 40px 20px 140px 20px; /* 140px embaixo evita corte pelo rodapé fixo */
     background-color: #0f172a;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
 
 #quiz-box {
     background-color: #1e293b;

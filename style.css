@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -6,8 +7,17 @@
 
 body {
     font-family: "Poppins", sans-serif;
-    background-color: #f4f0ea; 
+    background-color: #f4f0ea;
+    
+    /* Adicionado para a transição suave entre abas/páginas */
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
 }
+
+body.pagina-visivel {
+    opacity: 1;
+}
+
 
 header {
     background-color: #2d4a22;

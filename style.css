@@ -249,7 +249,79 @@ header {
 .link:hover {
     text-decoration: underline;
     }
-    
+
+/* --- SEÇÃO DE DENÚNCIA AMBIENTAL (CONTATO) --- */
+.conteudo-principal {
+    max-width: 900px;
+    margin: 40px auto 180px auto; /* Margem inferior maior por causa do footer fixo */
+    padding: 0 20px;
+}
+
+.secao-denuncia {
+    background-color: #ffffff;
+    border: 1px solid #c8b9a6;
+    border-radius: 12px;
+    padding: 35px 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    color: #3b2f2f;
+    line-height: 1.6;
+}
+
+.secao-denuncia h2 {
+    color: #2d4a22;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e2d7c5;
+    padding-bottom: 10px;
+}
+
+.secao-denuncia h3 {
+    color: #3e5c30;
+    font-size: 1.25rem;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.secao-denuncia p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.secao-denuncia ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.secao-denuncia li {
+    background-color: #f4f0ea;
+    border-left: 4px solid #2d4a22;
+    padding: 12px 16px;
+    border-radius: 6px;
+}
+
+.secao-denuncia a {
+    color: #2d4a22;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.secao-denuncia a:hover {
+    text-decoration: underline;
+    color: #3e5c30;
+}
+
+/* Ajuste para telas menores (celulares) */
+@media (max-width: 600px) {
+    .secao-denuncia {
+        padding: 25px 20px;
+    }
+
+    .secao-denuncia h2 {
+        font-size: 1.4rem;
+    }
+}
 /* ======================================================
    Isolamento de estilos para evitar conflito com style.css
    ====================================================== */
